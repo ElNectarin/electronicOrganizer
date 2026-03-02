@@ -1,0 +1,219 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "learn Js",
+      "description": "learn Js",
+      "date": 1615378961
+    },
+    {
+      "id": 2,
+      "title": "learn reactJs",
+      "description": "learn rectJs",
+      "date": 1615379000
+    },
+    {
+      "id": 3,
+      "title": "learn Feb",
+      "description": "learn rectJs",
+      "date": 1613391760
+    },
+    {
+      "id": 4,
+      "title": "learn Apr",
+      "description": "learn rectJs",
+      "date": 1618489360
+    }
+  ],
+  "lists": [
+    {
+      "name": "Задача 1",
+      "colorId": 3,
+      "id": 1
+    }
+  ],
+  "tasks": [
+    {
+      "listId": 1,
+      "text": "1",
+      "completed": true,
+      "id": 1
+    }
+  ],
+  "colors": [
+    {
+      "id": 1,
+      "hex": "#C9D1D3",
+      "name": "grey"
+    },
+    {
+      "id": 2,
+      "hex": "#42B883",
+      "name": "green"
+    },
+    {
+      "id": 3,
+      "hex": "#64C4ED",
+      "name": "blue"
+    },
+    {
+      "id": 4,
+      "hex": "#FFBBCC",
+      "name": "pink"
+    },
+    {
+      "id": 5,
+      "hex": "#B6E6BD",
+      "name": "lime"
+    },
+    {
+      "id": 6,
+      "hex": "#C355F5",
+      "name": "purple"
+    },
+    {
+      "id": 7,
+      "hex": "#110133",
+      "name": "black"
+    },
+    {
+      "id": 8,
+      "hex": "#FF6464",
+      "name": "red"
+    }
+  ],
+  "persons": [
+    {
+      "name": "Петров В.А.",
+      "phone": "123456789",
+      "colorId": 3,
+      "id": 1
+    },
+    {
+      "name": "Смиров А.П.",
+      "phone": "78563456",
+      "colorId": 5,
+      "id": 2
+    }
+  ],
+  "personinfo": [
+    {
+      "personId": 1,
+      "workPhone": "",
+      "dateBirth": "12.12.2022",
+      "work": "",
+      "email": "",
+      "webLink": "",
+      "id": 1
+    },
+    {
+      "personId": 2,
+      "workPhone": "89287709182",
+      "dateBirth": "",
+      "work": "ОАО РЖД",
+      "email": "",
+      "webLink": "",
+      "id": 2
+    },
+    {
+      "personId": 3,
+      "workPhone": "",
+      "dateBirth": "",
+      "work": "",
+      "email": "nikita@nikita.ru",
+      "webLink": "",
+      "id": 3
+    },
+    {
+      "personId": 2,
+      "workPhone": "511111",
+      "dateBirth": "",
+      "work": "",
+      "email": "",
+      "webLink": "",
+      "id": 4
+    }
+  ],
+  "noteLists": [
+    {
+      "textNoteList": "Продажи",
+      "colorId": 5,
+      "id": 2
+    },
+    {
+      "textNoteList": "1",
+      "colorId": 4,
+      "id": 3
+    }
+  ],
+  "notes": [
+    {
+      "noteListId": 2,
+      "textnote": "Тест Тест Тест",
+      "id": 1
+    },
+    {
+      "noteListId": 3,
+      "textnote": "12344",
+      "id": 2
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@admin.ru",
+      "password": "$2a$10$H7G1GNE8nsRrmKST9ab5TuFgULgZ/a1SMS4a3A.CX9dC/oohLdq26",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nikita21!",
+      "id": 1
+    },
+    {
+      "email": "miryushencko.nikita@yandex.ru",
+      "password": "$2a$10$bAY9GZ40.QYI1yld1gazaeZXlmlmLG7IoxEOaf2hzU.HSGgN/nBve",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nikita21!",
+      "id": 2
+    },
+    {
+      "email": "admin@admin.com",
+      "password": "$2a$10$zca4F.4mca8FCUNaU4753eZNsSL6Egt14Nb4TJoJNGIy5u42nYuO2",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nikita21!",
+      "id": 3
+    },
+    {
+      "email": "admin@admin.ruu",
+      "password": "$2a$10$nsL8hat9VoF9X.GmNx.td.l3Pe76jJ5phk0kdqbT88xkJoh/qjat2",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nikita21!",
+      "id": 4
+    },
+    {
+      "email": "sergeyivanov@rzd.ru",
+      "password": "$2a$10$r.Xjp0GPrfUZ1nt92Y1tMe1DW0UI79NqFL4Whs.AqnMxSEYwcWBzO",
+      "name": "Сергей",
+      "surname": "Иванов",
+      "confirmPassword": "Sergey21!",
+      "id": 5
+    },
+    {
+      "email": "miri@miri.ru",
+      "password": "$2a$10$DxORS8Uw.BEilsCTpBnMDOTX5lFsApo3phvX5eq5jnPBE0UP36G3C",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nm!12345",
+      "id": 6
+    },
+    {
+      "email": "nikita@nikita.ru",
+      "password": "$2a$10$8dM0J2wx7cWoEdbs6RLaGeRn2sn1eQyIQtrthZL7WTl2YfEGFNI8m",
+      "name": "Никита",
+      "surname": "Мирющенко",
+      "confirmPassword": "Nm!12345",
+      "id": 7
+    }
+  ]
+}

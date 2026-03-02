@@ -1,0 +1,10 @@
+.item {
+height: 100%;
+width: 100%;
+color:rgb(85, 87, 89);
+border-bottom: 1px solid rgb(95, 91, 107);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
